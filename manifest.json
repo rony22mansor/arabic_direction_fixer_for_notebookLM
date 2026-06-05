@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Arabic Direction Fixer",
+  "version": "1.0",
+  "description": "إصلاح مشكلة اتجاه النص في الردود المكتوبة باللغة العربية في موقع NotebookLM",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://notebooklm.google.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

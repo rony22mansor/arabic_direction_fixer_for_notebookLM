@@ -1,0 +1,18 @@
+body.rtl-fix-active .to-user-container {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+body.rtl-fix-active .katex {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  display: inline-block !important;
+}
+
+body.rtl-fix-active .katex * {
+  direction: ltr !important;
+}
+
+body.rtl-fix-active .message-actions {
+  direction: ltr !important;
+}
